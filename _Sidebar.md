@@ -1,15 +1,15 @@
-- [**Home**](https://github.com/MGXlab/CAT_pack/wiki/Home.md)
+- [**Home**](https://github.com/MGXlab/CAT_pack/wiki/Home)
 - **Installation and setup**
-   - [Installation](https://github.com/MGXlab/CAT_pack/wiki/Installation.md)
-   - [Reference databases](https://github.com/MGXlab/CAT_pack/wiki/Databases.md)
+   - [Installation](https://github.com/MGXlab/CAT_pack/wiki/Installation)
+   - [Reference databases](https://github.com/MGXlab/CAT_pack/wiki/Databases)
 - **Workflows**
    - [CAT - Classify contigs](https://github.com/MGXlab/CAT_pack/wiki/CAT)
-   - [BAT - Classify bins and MAGs](https://github.com/MGXlab/CAT_pack/wiki/BAT.md)
-   - [RAT - Profile a metagenome](https://github.com/MGXlab/CAT_pack/wiki/RAT.md)
+   - [BAT - Classify bins and MAGs](https://github.com/MGXlab/CAT_pack/wiki/BAT)
+   - [RAT - Profile a metagenome](https://github.com/MGXlab/CAT_pack/wiki/RAT)
 - **Reference**
-   - [Command line options](https://github.com/MGXlab/CAT_pack/wiki/Command-line-options.md)
-   - [Output files](https://github.com/MGXlab/CAT_pack/wiki/Output-files.md)
-   - [What do the assignments mean](https://github.com/MGXlab/CAT_pack/wiki/Taxonomic-assignments.md)
+   - [Command line options](https://github.com/MGXlab/CAT_pack/wiki/Command-line-options)
+   - [Output files](https://github.com/MGXlab/CAT_pack/wiki/Output-files)
+   - [What do the assignments mean](https://github.com/MGXlab/CAT_pack/wiki/Taxonomic-assignments)
 - **Advanced**
-   - [Build a reference database](https://github.com/MGXlab/CAT_pack/wiki/Build-a-reference-database.md)
-   - [Aligners, GPU, and resource usage](https://github.com/MGXlab/CAT_pack/wiki/Aligners-and-performance.md)
+   - [Build a reference database](https://github.com/MGXlab/CAT_pack/wiki/Build-a-reference-database)
+   - [Aligners, GPU, and resource usage](https://github.com/MGXlab/CAT_pack/wiki/Aligners-and-performance)
