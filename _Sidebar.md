@@ -7,6 +7,7 @@
    - [BAT - Classify bins and MAGs](https://github.com/MGXlab/CAT_pack/wiki/BAT)
    - [RAT - Profile a metagenome](https://github.com/MGXlab/CAT_pack/wiki/RAT)
 - **Reference**
+   - [Examples](https://github.com/MGXlab/CAT_pack/wiki/Examples)
    - [Command line options](https://github.com/MGXlab/CAT_pack/wiki/Command-line-options)
    - [Output files](https://github.com/MGXlab/CAT_pack/wiki/Output-files)
    - [What do the assignments mean](https://github.com/MGXlab/CAT_pack/wiki/Taxonomic-assignments)
