@@ -24,6 +24,7 @@ Then [Choose a reference database](Database) for your samples.
 | A bin FASTA or a folder of MAGs | [Classify bins and MAGs with BAT](BAT) | One taxonomic assignment table for the bins |
 | Reads or mapped reads, an assembly, and optionally MAGs | [Profile a metagenome with RAT](RAT) | A table of taxa and their read abundance |
 
+Alternatively you can look at some [examples](https://github.com/MGXlab/CAT_pack/wiki/Examples) here. 
 
 
 ## Advanced section
