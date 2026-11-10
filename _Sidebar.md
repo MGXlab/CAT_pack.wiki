@@ -3,7 +3,7 @@
    - [Installation](https://github.com/MGXlab/CAT_pack/wiki/Installation.md)
    - [Reference databases](https://github.com/MGXlab/CAT_pack/wiki/Databases.md)
 - **Workflows**
-   - [CAT - Classify contigs](https://github.com/MGXlab/CAT_pack/wiki/CAT.md)
+   - [CAT - Classify contigs](https://github.com/MGXlab/CAT_pack/wiki/CAT)
    - [BAT - Classify bins and MAGs](https://github.com/MGXlab/CAT_pack/wiki/BAT.md)
    - [RAT - Profile a metagenome](https://github.com/MGXlab/CAT_pack/wiki/RAT.md)
 - **Reference**
