@@ -89,3 +89,69 @@
 - `--path_to_mmseqs <path>`
 
   Path to MMseqs2, used with `--build_mmseqs2`.  
+
+- `--path_to_diamond <path>`
+
+  Path to DIAMOND. You can supply it if it is not on `PATH`.     
+
+# CAT options
+- `--contigs/-c <FILE[.gz|.bz2]>`
+   
+  Input contig FASTA file that you want to classify
+
+- `--database/-d <DIR>` 
+
+   Directory that contains the database and taxonomy files
+
+- `--range/-r <Decimal>` 
+
+   r parameter, this keeps hits within this percentage of the best bitscore for each query. Default is 10, with a range of 0 to 100
+
+- `--fraction/-f <Decimal>`
+
+  f parameter, this sets the fraction of bitscore support a taxon must exceeds. Default is 0.5, with a range of 0-0.99. 
+>[!NOTE] 
+> If the fraction is set to smaller than 0.5 one contig may have multiple classifications
+
+see [shared classification options](#Shared-classification-options) for more options. 
+
+# Shared classification options
+These options are available for CAT, BAT, and RAT unless noted otherwise.
+
+- `--no_stars`
+
+  Disables the adding of stars to taxis that suggest questionable taxonomic assignments.
+
+- `--log_file <FilePath>`
+
+   Set your own log path. By default this is <output_prefix>.log
+
+- `--tmpdir <DIR>`
+
+   Set a custom directory for temporary files
+
+- `--proteins_fasta/-p <FILE>`
+
+  Supply already predicted proteins, For RAT, this only applies to its CAT & BAT runs.
+
+## Shared alignment options
+
+- `--alignment_table/-a <FILE>`
+
+  Supply a alignment table and skip running a new alignment. Supply the matching protein FASTA with -p. For RAT direct-search hits, use `--alignment_unmapped` instead.
+
+- `--bit_score_column #`
+
+  Select a custom bitscore column, NOTE this uses a zero based index, so 2 for the third column or 9 for the eight column. By default it automatically detects compact input (Consisting of: query, target, bit-score) and BLAST6 default output (Containing twelve columns).
+
+- `--blast6_out`
+
+  Turns off the default compact alignment output table, and writes a twelve column BLAST6 alignment table
+
+- `--compress` 
+
+   Compresses the alignment tables in a gzip format.
+
+- `--top #`
+
+   Set a custom percentage range of the top alignment score for a query. Default is 11, with a range of 0 to 100 must exceed --range when generating alignments.
