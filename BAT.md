@@ -22,4 +22,4 @@ The headers in the predicted proteins fasta file must look like this >{contig}_{
 > [!NOTE]
 > CAT pack recognizes standard compact and BLAST6 tables. For a custom layout, keep query and target IDs in the first two columns and select the bitscore column with --bit_score_column. The index starts at zero, so 2 means the third column and 11 the twelfth.
 
-See [BAT commands and options](https://github.com/MGXlab/CAT_pack/wiki/Command-line-options) for flags and defaults.
+See [BAT commands and options](https://github.com/MGXlab/CAT_pack/wiki/Command-line-options#bat-options) for flags and defaults.
