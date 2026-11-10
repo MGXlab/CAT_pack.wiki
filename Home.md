@@ -9,16 +9,16 @@ Contig Annotation Tool (CAT) and Bin Annotation Tool (BAT) are pipelines for the
 > - von Meijenfeldt F.A.B., Arkhipova K., Cambuy D.D., Coutinho F.H., Dutilh B.E. Robust taxonomic classification of uncharted microbial sequences and bins with CAT and BAT. Genome Biology. 2019;20:217.
 
 ## Setup
-First [Install CAT pack](Installation.md) and check the required tools.
-Then [Choose a reference database](databases.md) for your samples.
+First [Install CAT pack](Installation) and check the required tools.
+Then [Choose a reference database](Database) for your samples.
 
 ## Quick start:
 
 | I have… | Start here | Result |
 | --- | --- | --- |
-| An assembly in a contig FASTA | [Classify contigs with CAT](CAT.md) | One taxonomic assignment table for the contigs |
-| A bin FASTA or a folder of MAGs | [Classify bins and MAGs with BAT](BAT.md) | One taxonomic assignment table for the bins |
-| Reads or mapped reads, an assembly, and optionally MAGs | [Profile a metagenome with RAT](RAT.md) | A table of taxa and their read abundance |
+| An assembly in a contig FASTA | [Classify contigs with CAT](CAT) | One taxonomic assignment table for the contigs |
+| A bin FASTA or a folder of MAGs | [Classify bins and MAGs with BAT](BAT) | One taxonomic assignment table for the bins |
+| Reads or mapped reads, an assembly, and optionally MAGs | [Profile a metagenome with RAT](RAT) | A table of taxa and their read abundance |
 
 
 
