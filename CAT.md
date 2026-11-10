@@ -30,4 +30,4 @@ The headers in the predicted proteins fasta file must look like this >{contig}_{
 - Use `add_names` to append names or `summarise` to aggregate a named classification table. 
 - If you plan to run BAT after a CAT run on the set of contigs from which the MAGs originate, you can use the previously predicted protein and alignment files to classify the MAGs.
 
-See [CAT commands and options](https://github.com/MGXlab/CAT_pack/wiki/Command-line-options)for flags and defaults.
+See [CAT commands and options](https://github.com/MGXlab/CAT_pack/wiki/Command-line-options) for flags and defaults.
