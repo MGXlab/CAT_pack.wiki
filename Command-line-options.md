@@ -115,6 +115,37 @@
 
 see [shared classification options](#Shared-classification-options) for more options. 
 
+# BAT options
+Classifies bins or metagenome-assembled genomes. 
+
+- `--bin_fasta/--bin_folder/-b <FILE|DIR>`
+
+   Input bin FASTA or directory of bin FASTAs.
+- `--output_prefix/--out_prefix/-o <str>`
+   
+   Sets the prefix for generated files. default is `out.BAT`
+
+- `--bin_suffix/-s <str>`
+
+   Selects files with this suffix when reading a bin directory. Also recognizes the corresponding gzip and bzip2 files. The default is `.fna`
+
+- `--database/-d <DIR>` 
+
+   Directory that contains the database and taxonomy files
+
+- `--range/-r <Decimal>` 
+
+   r parameter, this keeps hits within this percentage of the best bitscore for each query. Default is 5, with a range of 0 to 100
+
+- `--fraction/-f <Decimal>`
+
+  f parameter, this sets the fraction of bitscore support a taxon must exceeds. Default is 0.3, with a range of 0-0.99. 
+>[!NOTE] 
+> If the fraction is set to smaller than 0.5 one contig may have multiple classifications
+
+see [shared classification options](#Shared-classification-options) for more options. 
+
+
 # Shared classification options
 These options are available for CAT, BAT, and RAT unless noted otherwise.
 
@@ -154,4 +185,45 @@ These options are available for CAT, BAT, and RAT unless noted otherwise.
 
 - `--top #`
 
-   Set a custom percentage range of the top alignment score for a query. Default is 11, with a range of 0 to 100 must exceed --range when generating alignments.
+   Set a custom percentage range of the top alignment score for a query. Default is 11, with a range of 0 to 100 and must exceed the `--range` option
+
+### DIAMOND specific options
+
+- `--path_to_diamond <PATH>`
+   
+   Path to DIAMOND. Supply if it is not on PATH.  
+
+- `--diamond_mode {default, faster, fast, mid-sensitive, sensitive, more-sensitive, very-sensitive, ultra-sensitive}`
+  
+  Choose the sensitivity of diamond. By default this is set to default. This will increase sensitivity but will make alignment considerably slower.
+ 
+- `--block_size <Int>`
+
+   Setting the parameter lower will decrease memory and temporary disk space usage. Setting it higher will increase performance. Default is 12.
+   
+- `--index_chunks <int range>`  
+
+  For high memory machines, it is advised to set the parameter to 1 (currently the default). This parameter has no effect on temporary disk space usage.
+
+- `--no_self_hits`
+
+  Do not report identical self hits. Off by default.
+
+### MMseqs2 specific options
+
+- `--sensitivity <Decimal>` 
+
+  Mseqs2 CPU sensitivity (-s). GPU searches always use maximum sensitivity. The default is 5.7, with a range from 1.0 to 7.5. 
+
+- `--split_memory_limit <str>`
+
+   MMseqs2 max memory per split, e.g. 10M, 1G. 0 uses all available memory. The default is set to 0
+- `--path_to_mmseqs <path>`
+
+    Path to MMseqs2. Supply if it is not on PATH.                                                                       │
+
+- `--gpu`
+
+  Use MMseqs2 GPU search. Requires a database prepared with --build_mmseqs2 --gpu.        
+
+
