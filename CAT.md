@@ -1,15 +1,15 @@
 # Classify contigs with CAT
 
-CAT assigns taxonomy to each contig in an assembly. It predicts proteins, searches them against the [reference database](database.md), Where the lineage is the full taxonomic lineage of the classification of the ORF, and the bit-score the top-hit bit-score that is assigned to the ORF for voting. The BAT ORF2LCA output file has an extra column where ORFs are linked to the MAG in which they are found.
+CAT assigns taxonomy to each contig in an assembly. It predicts proteins, searches them against the [reference database](database), Where the lineage is the full taxonomic lineage of the classification of the ORF, and the bit-score the top-hit bit-score that is assigned to the ORF for voting. The BAT ORF2LCA output file has an extra column where ORFs are linked to the MAG in which they are found.
 
 ## Fresh run
 
-You need a nucleotide contig FASTA and the [[database files](https://github.com/MGXlab/CAT_pack/wiki/databases.md)](databases.md). The default aligner is DIAMOND.
+You need a nucleotide contig FASTA and the [database files](https://github.com/MGXlab/CAT_pack/wiki/Database). The default aligner is DIAMOND.
 ```bash
 CAT_pack cat -c {contigs fasta} -d {database folder}
 ```
 
-Multiple output files and a log file will be generated. The final classification files will be called out.CAT.ORF2LCA.txt and out.CAT.contig2classification.txt. Learn more here about [[output files and folders](https://github.com/MGXlab/CAT_pack/wiki/output.md)](output.md)
+Multiple output files and a log file will be generated. The final classification files will be called out.CAT.ORF2LCA.txt and out.CAT.contig2classification.txt. Learn more here about [output files and folders](https://github.com/MGXlab/CAT_pack/wiki/Output)
 
 ## Reuse predicted proteins and/or alignments
 
