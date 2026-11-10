@@ -1,5 +1,5 @@
 RAT estimates the taxonomic composition of metagenomes by integrating taxonomic signals from MAGs, contigs, and reads. RAT has been added to the CAT pack from version 6.0.
-To use RAT, you need the CAT pack database files (see [Getting started](#getting-started) for more information).
+To use RAT, you need the CAT pack database files (see [reference database](https://github.com/MGXlab/CAT_pack/wiki/Databases) for more information).
 
 RAT makes an integrated profile using MAGs/bins, contigs, and reads. To specify which elements should be integrated, use the `--mode` argument. Possible letters for `--mode` are `m` (for MAGs), `c` (for contigs), and `r` (for reads). All combinations of the three letters are possible, except `r` alone.
 To run RAT's complete workflow, specify the mode, read files, contig files, bin folder, and database files:
