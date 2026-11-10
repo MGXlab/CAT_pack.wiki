@@ -16,7 +16,7 @@ Read Annotation Tool (RAT) estimates the taxonomic composition of metagenomes us
 First [Install CAT pack](Installation) and check the required tools.
 Then [Choose a reference database](Database) for your samples.
 
-## Quick start:
+## Quick start
 
 | I have… | Start here | Result |
 | --- | --- | --- |
@@ -26,4 +26,4 @@ Then [Choose a reference database](Database) for your samples.
 
 
 
-Advanced section
+## Advanced section
