@@ -1,4 +1,3 @@
-## Getting started
 To get started with CAT/BAT/RAT, you will have to get the database files on your system.
 You can either download preconstructed database files, or generate them yourself.
 
