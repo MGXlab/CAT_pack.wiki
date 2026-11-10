@@ -1,6 +1,6 @@
 # Classify contigs with CAT
 
-CAT assigns taxonomy to each contig in an assembly. It predicts proteins, searches them against the [reference database](database), Where the lineage is the full taxonomic lineage of the classification of the ORF, and the bit-score the top-hit bit-score that is assigned to the ORF for voting. The BAT ORF2LCA output file has an extra column where ORFs are linked to the MAG in which they are found.
+CAT assigns taxonomy to each contig in an assembly. It predicts proteins, searches them against the [reference database](database), Where the lineage is the full taxonomic lineage of the classification of the ORF, and the bit-score the top-hit bit-score that is assigned to the ORF for voting.
 
 ## Fresh run
 
