@@ -5,10 +5,10 @@ CAT and BAT can be run from intermediate steps if files are formatted appropriat
 Read Annotation Tool (RAT) estimates the taxonomic composition of metagenomes using CAT and BAT output. A manuscript describing RAT with benchmarks can be found at https://doi.org/10.1038/s41467-024-47155-1.
 
 > [!IMPORTANT]
-> If you use CAT or BAT in your research, it would be great if you could cite us:
+> If you use CAT or BAT in your research, please cite:
 > - von Meijenfeldt F.A.B., Arkhipova K., Cambuy D.D., Coutinho F.H., Dutilh B.E. Robust taxonomic classification of uncharted microbial sequences and bins with CAT and BAT. Genome Biology. 2019;20:217.
 > 
-> If you use RAT in your research, it would be great if you could cite:
+> If you use RAT in your research, please cite:
 > - Hauptfeld, E., Pappas, N., van Iwaarden, S., Snoek B.L., Aldas-Vargas A., Dutilh B.E., von Meijenfeldt F.A.B. Integrating taxonomic signals from MAGs and contigs improves read annotation and taxonomic profiling of metagenomes. Nature Communications 15, 3373 (2024).
 > - von Meijenfeldt F.A.B., Arkhipova K., Cambuy D.D., Coutinho F.H., Dutilh B.E. Robust taxonomic classification of uncharted microbial sequences and bins with CAT and BAT. Genome Biology. 2019;20:217.
 
@@ -20,9 +20,9 @@ Then [Choose a reference database](Database) for your samples.
 
 | I have… | Start here | Result |
 | --- | --- | --- |
-| An assembly in a contig FASTA | [Classify contigs with CAT](CAT) | One taxonomic assignment table for the contigs |
-| A bin FASTA or a folder of MAGs | [Classify bins and MAGs with BAT](BAT) | One taxonomic assignment table for the bins |
-| Reads or mapped reads, an assembly, and optionally MAGs | [Profile a metagenome with RAT](RAT) | A table of taxa and their read abundance |
+| An assembly in a contig FASTA | [Classify contigs with CAT](CAT) | One taxonomic assignment table for contigs |
+| A bin FASTA or a folder of MAGs | [Classify bins/MAGs with BAT](BAT) | One taxonomic assignment table for bins/MAGs |
+| Reads or mapped reads, an assembly, and optionally MAGs | [Profile a metagenome with RAT](RAT) | A taxonomic profile based on read abundance |
 
 Alternatively you can look at some [examples](https://github.com/MGXlab/CAT_pack/wiki/Examples) here. 
 
