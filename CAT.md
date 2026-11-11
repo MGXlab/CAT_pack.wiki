@@ -21,6 +21,11 @@ CAT_pack cat -c {contigs fasta} -d {database folder} -p {predicted proteins fast
 
 The headers in the predicted proteins fasta file must look like this >{contig}_{ORFnumber}, so that CAT can couple contigs to ORFs. The alignment file must be tab-separated, with queried ORF in the first column, protein accession number in the second, and the bitscore in the twelfth or third. (changed since version 7.0.0b0) 
 
+### Reuse CAT output for BAT
+
+If you plan to run BAT after a CAT run on the set of contigs from which the MAGs originate, you can use the already predicted protein and alignment files to classify the MAGs much faster.
+
+
 > [!NOTE]
 > CAT pack recognizes standard compact and BLAST6 tables. For a custom layout, keep query and target IDs in the first two columns and select the bitscore column with `--bit_score_column`. The index starts at zero, so `2` means the third column and `11` the twelfth.
 
@@ -28,6 +33,6 @@ The headers in the predicted proteins fasta file must look like this >{contig}_{
 
 - Change `-r` or `-f` to adjust how CAT combines evidence.
 - Use `add_names` to append names or `summarise` to aggregate a named classification table. 
-- If you plan to run BAT after a CAT run on the set of contigs from which the MAGs originate, you can use the previously predicted protein and alignment files to classify the MAGs.
+
 
 See [CAT commands and options](https://github.com/MGXlab/CAT_pack/wiki/Command-line-options) for flags and defaults.
