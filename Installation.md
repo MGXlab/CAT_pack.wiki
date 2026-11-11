@@ -33,7 +33,7 @@ CAT_pack --version
 ```
 
 ## Dependencies and where to get them
-If you have installed CAT pack via pip install. You will need to install the following dependencies.
+If you have installed CAT pack via pip install, you will also need to install the following dependencies (not required for conda installation).
 
 * DIAMOND (default aligner), https://github.com/bbuchfink/diamond.
 
@@ -41,8 +41,8 @@ If you have installed CAT pack via pip install. You will need to install the fol
 
 RAT further requires (not needed for CAT and BAT):
 
->Use either BWA or BWA-MEM2 when mapping reads. BWA-MEM2 is recommended due to its speed increase. No mapper is required when supplying existing mappings.
-* BWA, https://github.com/lh3/bwa.
+>Use either BWA or BWA-MEM2 when mapping reads. We recommend BWA-MEM2 due to its speed increase. No mapper is required when supplying existing mappings.
+* BWA, https://github.com/lh3/bwa. OR
 * BWA-MEM2, https://github.com/bwa-mem2/bwa-mem2
 
 * SAMtools, http://www.htslib.org/download/.
