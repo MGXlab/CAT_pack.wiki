@@ -3,7 +3,7 @@ You can either download preconstructed database files, or generate them yourself
 
 ### Downloading preconstructed database files
 
-To download the database files, find the most recent pre-packaged database on [tbb.bio.uu.nl/tina/CAT\_pack\_prepare/](https://tbb.bio.uu.nl/tina/CAT_pack_prepare/), download and extract, and you are ready to go!
+To download the database files, find the most recent preconstructed database on [tbb.bio.uu.nl/tina/CAT\_pack\_prepare/](https://tbb.bio.uu.nl/tina/CAT_pack_prepare/), download and extract, and you are ready to go!
 
 For NCBI nr:
 ```
