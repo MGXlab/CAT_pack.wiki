@@ -1,7 +1,7 @@
-CAT pack (v7.0.0b0) requires Python 3.11 or newer. CAT pack has been tested on Linux, and the tools are expected to run on macOS.
+CAT pack (v7.0.0b0) requires Python 3.11 or newer. CAT pack has been tested on Linux (Ubuntu 24), and the tools are expected to run on macOS.
 
 ## Install via CONDA
-You need a conda-compatible package manager (currently either [pixi](https://pixi.sh/), [conda](https://docs.conda.io/projects/conda), or [micromamba](https://mamba.readthedocs.io/)) and the Bioconda channel already activated (see [Usage](https://bioconda.github.io/index.html#bioconda-setup)). Below is shown how how to install with conda (for micromamba and mamba, commands are essentially the same as with conda).
+You need a conda-compatible package manager (currently either [pixi](https://pixi.sh/), [conda](https://docs.conda.io/projects/conda), or [micromamba](https://mamba.readthedocs.io/)) and the Bioconda channel already activated (see [Usage](https://bioconda.github.io/index.html#bioconda-setup)). Below is shown how how to install with conda (for micromamba and mamba, commands are the same as with conda, just replace 'conda' with e.g. 'mamba').
 
 With [conda](https://conda.io/) installed and the Bioconda channel set up (see [Usage](https://bioconda.github.io/index.html#bioconda-setup)), to install into an existing and activated environment, run:
 ```bash
