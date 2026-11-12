@@ -23,3 +23,13 @@ CAT_pack cat -c contigs.fna -d prepared_db -o gpu-cat --aligner mmseqs2 --gpu
 ```
 
 Preparing the database also requires DIAMOND. GPU searches use maximum sensitivity. The `--sensitivity` option applies to MMseqs2 CPU searches. For hardware and driver details, see the [MMseqs2 GPU guide](https://github.com/soedinglab/MMseqs2/wiki#gpu-accelerated-search).
+
+## Optimising running time, RAM, and disk usage
+CAT and BAT may take a while to run, and may use quite a lot of RAM and disk space. Depending on what you value most, you can tune CAT and BAT to maximize one and minimize others. The classification algorithm itself is fast and is friendly on memory and disk space. The most expensive step is alignment with DIAMOND, hence tuning alignment parameters will have the highest impact:
+
+- The `-n / --threads` argument allows you to choose the number of cores to deploy.
+- You can choose to run DIAMOND in sensitive mode with the `--diamond_mode sensitive` flag. This will increase sensitivity but will make alignment considerably slower.
+- Setting the `--block_size` parameter lower will decrease memory and temporary disk space usage. Setting it higher will increase performance.
+- For high memory machines, it is advised to set `--index_chunks` to 1 (currently the default). This parameter has no effect on temporary disk space usage.
+- You can specify the location of temporary DIAMOND files with the `--tmpdir` argument.
+
