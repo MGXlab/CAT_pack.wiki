@@ -220,7 +220,7 @@ These options are available for CAT, BAT, and RAT unless noted otherwise.
    MMseqs2 max memory per split, e.g. 10M, 1G. 0 uses all available memory. The default is set to 0
 - `--path_to_mmseqs <path>`
 
-    Path to MMseqs2. Supply if it is not on PATH.                                                                       │
+    Path to MMseqs2. Supply if it is not on PATH.
 
 - `--gpu`
 
