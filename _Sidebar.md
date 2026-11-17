@@ -10,7 +10,6 @@
    - [Examples](https://github.com/MGXlab/CAT_pack/wiki/Examples)
    - [Command line options](https://github.com/MGXlab/CAT_pack/wiki/Command-line-options)
    - [Interpreting the output files](https://github.com/MGXlab/CAT_pack/wiki/Output-files)
-   - [Taxonomic annotation](https://github.com/MGXlab/CAT_pack/wiki/Taxonomic-assignments)
 - **Advanced**
    - [Build a reference database](https://github.com/MGXlab/CAT_pack/wiki/Build-a-reference-database)
    - [Aligners, GPU, and resource usage](https://github.com/MGXlab/CAT_pack/wiki/Aligners-and-performance)
