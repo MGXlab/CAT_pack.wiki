@@ -165,6 +165,117 @@ These options are available for CAT, BAT, and RAT unless noted otherwise.
 
   Supply already predicted proteins, For RAT, this only applies to its CAT & BAT runs.
 
+# RAT options
+
+Assigns taxonomy to reads using bins, contigs, and direct searches.
+
+- `--contigs_fasta/-c <FILE[.gz|.bz2]>`
+    
+    Input contig FASTA file.
+    
+- `--database/-d <DIR>`
+    
+    Directory that contains the database and taxonomy files.
+    
+- `--mode/-m {mcr, cr, mr, mc, c, m}`
+    
+    Choose the classification mode. `m` uses bins or MAGs, `c` uses contigs, and `r` enables direct searches of sequences that remain unclassified.
+    
+    - `mcr`: Use bins, contigs, and direct searches.
+        
+    - `cr`: Use contigs and direct searches.
+        
+    - `mr`: Use bins and direct searches.
+        
+    - `mc`: Use bins and contigs.
+        
+    - `c`: Use contigs.
+        
+    - `m`: Use bins.
+        
+- `--output_prefix/--out_prefix/-o <str>`
+    
+    Sets the prefix for generated files. The default is `out.RAT`.
+    
+- `--read_file/-r <FILE[.gz|.bz2]>`
+    
+    Input read file. For paired-end reads, repeat the option:
+    
+    ```
+    --read_file reads_R1.fq.gz --read_file reads_R2.fq.gz
+    ```
+    
+- `--bam_file <FILE>`
+    
+    Supply an existing sorted BAM or SAM mapping file and skip running a new read mapping. Repeat the option to supply separate mate files.
+    
+
+> [!NOTE]  
+> A new direct search still requires the original read files. Supply these with `--read_file`, or supply existing direct-search results with `--alignment_unmapped` or `--u2c`.
+
+- `--bin_fasta/--bin_folder/-b <FILE|DIR>`
+    
+    Input bin FASTA or directory of bin FASTAs. Required if the classification mode includes `m`.
+    
+- `--bin_suffix/-s <str>`
+    
+    Selects files with this suffix when reading a bin directory. Also recognizes the corresponding gzip and bzip2 files. The default is `.fna`.
+    
+- `--c2c <FILE[.gz|.bz2]>`
+    
+    Supply an existing contig2classification file and skip running CAT again.
+    
+- `--b2c <FILE[.gz|.bz2]>`
+    
+    Supply an existing bin2classification file and skip running BAT again. The bin FASTA files are still required to couple contigs to bins.
+    
+- `--u2c <FILE[.gz|.bz2]>`
+    
+    Supply an existing unmapped2classification file and skip the direct search and classification.
+    
+- `--alignment_unmapped <FILE[.gz|.bz2]>`
+    
+    Supply an alignment table for reads and contigs that could not be classified by CAT/BAT. This skips running a new direct alignment.
+    
+- `--read2classification`
+    
+    Write a classification row for each read or mate.
+    
+- `--mapping_quality #`
+    
+    Minimum mapping quality Phred score. The default is `2`, with a range of `0` to `255`.
+    
+- `--mapper {bwa, bwa-mem2}`
+    
+    Choose the read mapper. The default is `bwa`.
+    
+- `--path_to_bwa <PATH>`
+    
+    Path to the selected BWA or BWA-MEM2 executable. Supply if it is not on PATH.
+    
+- `--path_to_samtools <PATH>`
+    
+    Path to SAMtools. Supply if it is not on PATH.
+    
+- `--sort_memory_mib #`
+    
+    Set the memory used by SAMtools sorting per thread, in MiB. The minimum is `1`. If not supplied, SAMtools uses its own default.
+    
+- `--range <Decimal>`
+    
+    r parameter, this keeps hits within this percentage of the best bitscore for each query. The default is `10`, with a range of `0` to `100`.
+    
+
+> [!NOTE]  
+> For RAT, `-r` is used for read files. Use `--range` to change the r parameter.
+
+- `--fraction/-f <Decimal>`
+    
+    f parameter, this sets the fraction of bitscore support a taxon must exceed. The default is `0.5`, with a range of `0` to `0.99`.
+    
+
+See [shared classification options](#shared-classification-options) for more options.
+
 ## Shared alignment options
 
 - `--alignment_table/-a <FILE>`
@@ -226,4 +337,91 @@ These options are available for CAT, BAT, and RAT unless noted otherwise.
 
   Use MMseqs2 GPU search. Requires a database prepared with --build_mmseqs2 --gpu.        
 
+# Memory options
 
+These options are available for CAT, BAT, and RAT. Only one memory option can be selected.
+
+- `--low_memory`
+    
+    Use an estimated memory budget of up to 1 GiB.
+    
+- `--high_memory`
+    
+    Use all detected available memory. This is also the default.
+    
+- `--available_memory #`
+    
+    Set the estimated available memory in GiB. The minimum is `1`.
+    
+
+> [!NOTE]  
+> These options control CAT_pack’s memory budget. They do not set a hard memory limit for external tools such as DIAMOND or MMseqs2.
+
+# Add_names options
+
+Add taxonomic names to CAT, BAT, or RAT classification output files.
+
+- `--input_file/-i <FILE>`
+    
+    Input classification or ORF2LCA output file.
+    
+- `--output_file/-o <FILE>`
+    
+    Output file.
+    
+- `--database/-d <DIR>`
+    
+    Directory that contains the database and taxonomy files.
+    
+- `--only_official`
+    
+    Only output official taxonomic ranks: superkingdom, phylum, class, order, family, genus, and species.
+    
+- `--exclude_scores`
+    
+    Do not include bitscore support scores in the lineage of a classification output file.
+    
+- `--force`
+    
+    Overwrite existing output files.
+    
+- `--quiet/-q`
+    
+    Turns off verbose terminal output.
+    
+- `--debug`
+    
+    Show debugging information and unexpected-error tracebacks.
+    
+
+# Summarise options
+
+Summarise a named CAT or BAT classification file.
+
+- `--input_file/-i <FILE>`
+    
+    Input named CAT contig classification or BAT bin classification file.
+    
+- `--output_file/-o <FILE>`
+    
+    Output summary file.
+    
+- `--contigs_fasta/-c <FILE>`
+    
+    Contig FASTA file. Required if you want to summarise a contig classification file.
+    
+- `--force`
+    
+    Overwrite existing output files.
+    
+- `--quiet/-q`
+    
+    Turns off verbose terminal output.
+    
+- `--debug`
+    
+    Show debugging information and unexpected-error tracebacks.
+    
+
+> [!NOTE]  
+> Currently only official ranks are supported, and the input file must contain a single classification per contig or bin.
