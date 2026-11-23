@@ -4,7 +4,7 @@ CAT and BAT can be run from intermediate steps if files are formatted appropriat
 
 Read Annotation Tool (RAT) estimates the taxonomic composition of metagenomes using CAT and BAT output. A manuscript describing RAT with benchmarks can be found at https://doi.org/10.1038/s41467-024-47155-1.
 
-> [!IMPORTANT]
+> [!TIP]
 > If you use CAT or BAT in your research, please cite:
 > - von Meijenfeldt F.A.B., Arkhipova K., Cambuy D.D., Coutinho F.H., Dutilh B.E. Robust taxonomic classification of uncharted microbial sequences and bins with CAT and BAT. Genome Biology. 2019;20:217.
 > 
