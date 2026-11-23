@@ -5,11 +5,11 @@ You need a conda-compatible package manager (currently either [pixi](https://pix
 
 With [conda](https://conda.io/) installed and the Bioconda channel set up (see [Usage](https://bioconda.github.io/index.html#bioconda-setup)), to install into an existing and activated environment, run:
 ```bash
-conda install cat_pack -c bioconda
+conda install cat_pack -c bioconda -c conda-forge
 ```
 Alternatively, to install into a new environment, run:
 ```bash
-conda create -n envname cat_pack -c bioconda
+conda create -n envname cat_pack -c bioconda -c conda-forge
 ```
 with `envname` being the name of the desired environment.
 
